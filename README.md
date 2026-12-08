@@ -1,5 +1,7 @@
-## れい | Rei | @rei78 | @rei78_4e
+## れいはる | Rei-haru | @rei78 | @rei78_4e
 
-Rust, CLI, Lib, FP, Linux, Nix, etc…
+i write Rust, CLI, Library.
+i like FP, Linux, Nix.
 
 https://rei78.cc
+
